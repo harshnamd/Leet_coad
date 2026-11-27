@@ -36,6 +36,7 @@ Happy Coding! 🎉
 | [0001-two-sum](https://github.com/harshnamd/Leet_coad/tree/master/0001-two-sum) |
 | [0047-permutations-ii](https://github.com/harshnamd/Leet_coad/tree/master/0047-permutations-ii) |
 | [0084-largest-rectangle-in-histogram](https://github.com/harshnamd/Leet_coad/tree/main/LeetCode/Hard/0084-largest-rectangle-in-histogram/) | Hard |
+| [0435-non-overlapping-intervals](https://github.com/harshnamd/Leet_coad/tree/master/0435-non-overlapping-intervals) |
 | [0540-single-element-in-a-sorted-array](https://github.com/harshnamd/Leet_coad/tree/main/LeetCode/Medium/0540-single-element-in-a-sorted-array/) | Medium |
 | [1472-design-browser-history](https://github.com/harshnamd/Leet_coad/tree/main/LeetCode/Medium/1472-design-browser-history/) | Medium |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/harshnamd/Leet_coad/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
@@ -81,6 +82,7 @@ Happy Coding! 🎉
 ## Dynamic Programming
 |  |
 | ------- |
+| [0435-non-overlapping-intervals](https://github.com/harshnamd/Leet_coad/tree/master/0435-non-overlapping-intervals) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/harshnamd/Leet_coad/tree/master/3751-total-waviness-of-numbers-in-range-i) |
 ## Enumeration
 |  |
@@ -103,4 +105,9 @@ Happy Coding! 🎉
 |  |
 | ------- |
 | [0047-permutations-ii](https://github.com/harshnamd/Leet_coad/tree/master/0047-permutations-ii) |
+| [0435-non-overlapping-intervals](https://github.com/harshnamd/Leet_coad/tree/master/0435-non-overlapping-intervals) |
+## Greedy
+|  |
+| ------- |
+| [0435-non-overlapping-intervals](https://github.com/harshnamd/Leet_coad/tree/master/0435-non-overlapping-intervals) |
 <!---LeetCode Topics End-->
